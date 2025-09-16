@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi Kasir - CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Aplikasi Kasir</h1>
+
+    <!-- Form Tambah / Edit Barang -->
+    <form id="formBarang">
+      <input type="hidden" id="editIndex">
+      <input type="text" id="nama" placeholder="Nama Barang" required>
+      <input type="number" id="harga" placeholder="Harga" required>
+      <input type="number" id="stok" placeholder="Stok" required>
+      <button type="submit">Simpan</button>
+    </form>
+
+    <!-- Tabel Barang -->
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Barang</th>
+          <th>Harga</th>
+          <th>Stok</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tabelBarang"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
